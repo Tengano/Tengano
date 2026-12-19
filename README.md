@@ -20,7 +20,7 @@
 
 ## About Me
 -  Studying at **Vinh University**
--  Language can speak: **Vietnamese, English, Spanish**
+-  Language can speak: **Vietnamese, English, Chinese, Spanish**
 
 ## Tech Stack & Tools
 <p align="left">
